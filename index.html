@@ -480,6 +480,22 @@ a.brand img{display:block;height:46px;width:auto}
 @media (prefers-reduced-motion: reduce){.cl-wmv{clip-path:none;transform:none}}
 </style>
 <style>a.brand svg{display:block;height:44px;width:auto}@media (max-width:520px){a.brand svg{height:36px}}.gd-brand svg{display:block;height:28px;width:auto}.site-card .sc-mark svg{width:30px;height:auto;display:block}</style>
+<style>
+.st-inline{font:700 14px var(--ff-display);color:var(--focus);background:none;border:0;padding:0;margin-left:6px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;gap:5px}
+.st-inline svg{width:15px;height:15px}
+.st-inline:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.doc-card{display:flex;align-items:center;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 18px}
+.doc-ic{position:relative;flex-shrink:0;width:46px;height:58px;border-radius:5px;background:#fff;border:1px solid #D7DDEA;box-shadow:0 8px 18px -10px rgba(11,29,73,.45);display:flex;flex-direction:column;gap:4px;padding:10px 8px 0}
+.doc-ic i{display:block;height:3px;border-radius:2px;background:#DCE2EE}
+.doc-ic b{position:absolute;left:-6px;bottom:7px;font:800 9px var(--ff-display);color:#fff;background:#F4476B;border-radius:4px;padding:2px 5px;letter-spacing:.04em}
+.doc-txt{min-width:0;flex:1}
+.doc-txt strong{display:block;font:800 15px/1.25 var(--ff-display);color:var(--fg)}
+.doc-txt span{display:block;margin-top:3px;font-size:13px;color:var(--muted)}
+.doc-act{display:flex;gap:6px;flex-shrink:0}
+.doc-act .btn{min-height:40px;padding:8px 12px;font-size:13px;border-radius:10px}
+.doc-act a.btn{width:40px;padding:0}
+@media (max-width:420px){.doc-card{flex-wrap:wrap}.doc-act{width:100%}.doc-act .btn:first-child{flex:1}}
+</style>
 </head><body>
 <div id="core-loader" aria-hidden="true">
   <div class="cl-layer cl-y"></div><div class="cl-layer cl-t"></div><div class="cl-layer cl-c"></div>
@@ -638,7 +654,7 @@ a.brand img{display:block;height:46px;width:auto}
         <span class="step">05 / 06</span>
       </div>
       <div class="decl">
-        <label class="chk"><input type="checkbox" class="d" id="d1"><span><b>1.</b>Am luat cunoștință de Statutul sindicatului, îl accept și mă oblig să îi respect prevederile.</span></label>
+        <label class="chk"><input type="checkbox" class="d" id="d1"><span><b>1.</b>Am luat cunoștință de Statutul sindicatului, îl accept și mă oblig să îi respect prevederile.<button type="button" class="st-inline" data-st-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 012-2h12v16H6a2 2 0 00-2 2z"/><path d="M4 5v16M8 7h6M8 11h6"/></svg>Citește statutul</button></span></label>
         <label class="chk"><input type="checkbox" class="d" id="d2"><span><b>2.</b>Nu sunt membru al unui alt sindicat la data prezentei înscrieri.</span></label>
         <label class="chk"><input type="checkbox" class="d" id="d3"><span><b>3.</b>Sunt de acord cu reținerea lunară a cotizației sindicale (în cuantumul stabilit prin statut) prin statele de plată ale unității.</span></label>
         <label class="chk"><input type="checkbox" class="d" id="d4"><span><b>4.</b>Îmi exprim acordul cu privire la prelucrarea datelor cu caracter personal în scopuri statutare și sindicale, conform GDPR (Regulamentul UE 2016/679).</span></label>
@@ -689,6 +705,7 @@ a.brand img{display:block;height:46px;width:auto}
         <div class="mail"><code id="mailAddr">Sindicatul.CORE@forvia.com</code><button type="button" class="btn btn-line" id="copyMail" style="min-height:36px;padding:6px 12px;font-size:13px">Copiază</button></div>
       </div>
     </div>
+    <div class="doc-card"><span class="doc-ic" aria-hidden="true"><i></i><i></i><i style="width:70%"></i><i></i><i style="width:60%"></i><b>PDF</b></span><div class="doc-txt"><strong>Statutul Sindicatului C.O.R.E.</strong><span>PDF · 15 pagini · 10 capitole</span></div><div class="doc-act"><button type="button" class="btn btn-line" data-st-open>Citește</button><a class="btn btn-line" href="Statut_Sindicat_CORE.pdf" download="Statut_Sindicat_CORE.pdf" aria-label="Descarcă statutul (PDF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a></div></div>
     <a class="site-card" href="https://sindicatulcore.github.io/site/" data-core-nav>
       <span class="sc-mark"><svg class="" viewBox="-0.6 -0.6 40.2 39.2" width="30" height="29.3" aria-hidden="true"><path fill="#06CBAD" d="M22.98,8.4l-3.39-5.88c-.84-1.45-2.7-1.95-4.16-1.11-1.46.84-1.96,2.7-1.12,4.16l3.41,5.91c1.09,1.83,2.64,3.41,4.62,4.55,2.06,1.19,4.31,1.74,6.54,1.72h0s6.53,0,6.53,0c1.68,0,3.05-1.37,3.05-3.05,0-1.68-1.37-3.04-3.05-3.04h-6.66s0,0,0,0C26.31,11.66,24.16,10.35,22.98,8.4H22.98Z"/><path fill="#FA466B" d="M9.8,16.01l-3.4-5.87c-.84-1.46-.34-3.32,1.12-4.16,1.45-.84,3.32-.35,4.16,1.11l3.41,5.91c1.04,1.85,1.64,3.99,1.64,6.27s-.66,4.61-1.79,6.52h0s-3.26,5.66-3.26,5.66c-.84,1.46-2.71,1.96-4.16,1.12-1.46-.84-1.96-2.71-1.12-4.16l3.33-5.77h0C10.96,20.52,10.89,18.01,9.8,16.01H9.8Z"/><path fill="#F6CD01" d="M22.98,30.14l-3.39,5.88c-.84,1.46-2.7,1.96-4.16,1.11-1.46-.84-1.96-2.7-1.12-4.16l3.41-5.9c1.09-1.83,2.64-3.42,4.62-4.56,2.06-1.19,4.31-1.74,6.54-1.71h0s6.53,0,6.53,0c1.68,0,3.05,1.36,3.05,3.04,0,1.68-1.37,3.04-3.05,3.04h-6.66s0,0,0,0C26.31,26.88,24.16,28.19,22.98,30.14H22.98Z"/><path fill="#F6CD01" d="M28.81,37.5c2.09,0,3.78-1.69,3.78-3.77,0-2.09-1.69-3.78-3.78-3.78-2.08,0-3.77,1.69-3.77,3.78C25.04,35.81,26.73,37.5,28.81,37.5H28.81Z"/><path fill="#FA466B" d="M.51,17.38c-1.05,1.81-.43,4.12,1.38,5.16,1.8,1.04,4.11.42,5.16-1.38,1.04-1.81.42-4.12-1.39-5.16C3.86,14.96,1.55,15.58.51,17.38H.51Z"/><path fill="#06CBAD" d="M32.08,2.93c-1.04-1.81-3.35-2.43-5.16-1.38-1.8,1.04-2.42,3.35-1.38,5.15,1.04,1.81,3.35,2.43,5.16,1.38C32.5,7.04,33.12,4.73,32.08,2.93H32.08Z"/></svg></span>
       <span class="sc-txt"><b>Vrei să afli mai multe despre CORE?</b><span>Filmul, valorile și echipa fondatoare, pe site.</span></span>
@@ -1008,7 +1025,7 @@ renderCnp(); update();
   const VIDEO='https://jumpshare.com/embed/96PHno0VuETXzyvpMVwK';
   const STEPS=[
     {h:'Completează datele, exact ca în buletin.', p:'La CNP, <strong>ultima cifră este cifra de control</strong>: se calculează din primele 12. Dacă o singură cifră e greșită, formularul te anunță. Copiază-l cifră cu cifră din actul de identitate.', go:'section[aria-labelledby="h1s"]'},
-    {h:'Bifează cele 4 declarații.', p:'Sunt declarațiile din cererea oficială: statutul, apartenența la alt sindicat, reținerea cotizației și acordul GDPR. Citește-le, apoi bifează-le pe toate.', go:'section[aria-labelledby="h5s"]'},
+    {h:'Bifează cele 4 declarații.', p:'Sunt declarațiile din cererea oficială: statutul, apartenența la alt sindicat, reținerea cotizației și acordul GDPR. Citește-le, apoi bifează-le pe toate. Statutul complet îl poți citi chiar din formular.', go:'section[aria-labelledby="h5s"]'},
     {h:'Semnează direct pe ecran.', p:'Cu degetul pe telefon, cu mouse-ul sau stylusul pe calculator. Greșești? Apasă <strong>„Anulează trăsătura”</strong> sau <strong>„Șterge”</strong> și semnezi din nou.', go:'section[aria-labelledby="h6s"]'},
     {h:'Descarci PDF-ul și îl trimiți.', p:'Primești cererea oficială, completată și semnată, în 2 exemplare. Trimite-o la <strong>Sindicatul.CORE@forvia.com</strong> sau predă-o reprezentantului CORE din locația ta.', go:'.actions'}
   ];
@@ -1076,4 +1093,180 @@ renderCnp(); update();
   whenIntroDone(()=>{ if(store.get('core-guide-hide')==='1') openBtn.classList.add('show'); else open(); });
 })();
 </script>
+<style>
+/* ---------- Statut reader (shared by both CORE sites) ---------- */
+#st{position:fixed;inset:0;z-index:950;display:none;color:#fff;font-family:Raleway,"Segoe UI",Arial,sans-serif}
+#st.open{display:block}
+#st .st-back{position:absolute;inset:0;background:rgba(3,8,24,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;transition:opacity .4s ease}
+#st.in .st-back{opacity:1}
+#st .st-sheet{position:absolute;inset:max(14px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) max(14px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));max-width:1320px;margin:0 auto;border-radius:26px;overflow:hidden;background:#060E26;box-shadow:0 50px 120px -30px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.1);display:flex;flex-direction:column;transform:translateY(40px) scale(.97);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.1,1),opacity .4s ease}
+#st.in .st-sheet{transform:none;opacity:1}
+.st-top{position:relative;display:flex;align-items:center;gap:14px;padding:14px 16px 14px 22px;border-bottom:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+.st-title{display:flex;align-items:center;gap:12px;min-width:0;flex:1 1 260px}
+.st-title svg{flex-shrink:0}
+.st-title b{display:block;font:800 17px/1.2 Poppins,"Segoe UI",Arial,sans-serif}
+.st-title small{display:block;margin-top:2px;font:500 13px Raleway,sans-serif;color:#AEB9D6}
+.st-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.st-pg{font:700 14px Poppins,sans-serif;color:#C9D3EC;padding:0 8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st-ib{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .2s}
+.st-ib:hover{background:rgba(255,255,255,.16)}
+.st-ib svg{width:18px;height:18px}
+.st-dl{display:inline-flex;align-items:center;gap:8px;font:700 14.5px Poppins,"Segoe UI",Arial,sans-serif;color:#0B1D49;background:#F4476B;border-radius:40px;padding:11px 18px;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}
+.st-dl:hover{background:#ff6283;transform:translateY(-1px)}
+.st-dl svg{width:17px;height:17px}
+.st-body{flex:1;min-height:0;display:grid;grid-template-columns:320px minmax(0,1fr)}
+.st-toc{border-right:1px solid rgba(255,255,255,.1);overflow:auto;padding:18px 14px 24px}
+.st-toc h3{margin:4px 8px 12px;font:700 13px Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7F8DB5}
+.st-toc ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.st-ch{width:100%;text-align:left;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start;padding:10px 10px;border-radius:14px;border:1px solid transparent;background:none;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.st-ch:hover{background:rgba(255,255,255,.05)}
+.st-ch[aria-current="true"]{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16)}
+.st-ch .n{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font:800 15px Poppins,sans-serif;color:#0B1D49;background:var(--c)}
+.st-ch b{display:block;font:700 15px/1.3 Poppins,"Segoe UI",Arial,sans-serif}
+.st-ch small{display:block;margin-top:3px;font:500 13px Raleway,sans-serif;color:#AEB9D6}
+.st-view{position:relative;overflow:auto;background:#0B1636;padding:26px 20px 60px;scroll-behavior:smooth}
+.st-pages{display:flex;flex-direction:column;align-items:center;gap:22px}
+.st-page{position:relative;width:min(100%,calc(760px * var(--z,1)));aspect-ratio:595.32/841.92;background:#fff;border-radius:6px;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);overflow:hidden}
+.st-page canvas{display:block;width:100%;height:100%}
+.st-page .num{position:absolute;right:10px;bottom:8px;font:700 11px Poppins,sans-serif;color:#9AA6C2;background:rgba(255,255,255,.85);border-radius:10px;padding:2px 8px}
+.st-page.ld::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(11,29,73,.06) 50%,transparent 70%) #F5F7FB;background-size:200% 100%;animation:stsh 1.2s linear infinite}
+@keyframes stsh{to{background-position:-200% 0}}
+.st-msg{max-width:520px;margin:60px auto;text-align:center;font-size:17px;color:#C9D3EC;line-height:1.55}
+.st-msg a{color:#fff;font-weight:700}
+.st-mtoc{display:none;width:100%}
+.st-mtoc select{width:100%;font:600 15px Poppins,sans-serif;color:#fff;background:#0B1636;border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:10px 12px}
+#st :is(button,a,select):focus-visible{outline:3px solid #0ACDB0;outline-offset:3px}
+html.st-lock{overflow:hidden}
+@media (max-width:860px){
+  .st-body{grid-template-columns:minmax(0,1fr)}
+  .st-toc{display:none}
+  .st-mtoc{display:block}
+  .st-top{padding:12px 12px 12px 16px;gap:10px}
+  .st-dl span{display:none}
+  .st-dl{padding:11px 13px}
+  .st-view{padding:16px 10px 40px}
+  .st-zoom{display:none}
+}
+@media (prefers-reduced-motion: reduce){#st *{transition:none!important;animation:none!important}.st-view{scroll-behavior:auto}}
+</style>
+
+<div id="st" role="dialog" aria-modal="true" aria-labelledby="stTitle" hidden>
+  <div class="st-back" data-st-close></div>
+  <div class="st-sheet">
+    <div class="st-top">
+      <div class="st-title">
+        <svg viewBox="-0.6 -0.6 40.2 39.2" width="34" height="33" aria-hidden="true"><path fill="#06CBAD" d="M22.98,8.4l-3.39-5.88c-.84-1.45-2.7-1.95-4.16-1.11-1.46.84-1.96,2.7-1.12,4.16l3.41,5.91c1.09,1.83,2.64,3.41,4.62,4.55,2.06,1.19,4.31,1.74,6.54,1.72h0s6.53,0,6.53,0c1.68,0,3.05-1.37,3.05-3.05,0-1.68-1.37-3.04-3.05-3.04h-6.66s0,0,0,0C26.31,11.66,24.16,10.35,22.98,8.4H22.98Z"/><path fill="#FA466B" d="M9.8,16.01l-3.4-5.87c-.84-1.46-.34-3.32,1.12-4.16,1.45-.84,3.32-.35,4.16,1.11l3.41,5.91c1.04,1.85,1.64,3.99,1.64,6.27s-.66,4.61-1.79,6.52h0s-3.26,5.66-3.26,5.66c-.84,1.46-2.71,1.96-4.16,1.12-1.46-.84-1.96-2.71-1.12-4.16l3.33-5.77h0C10.96,20.52,10.89,18.01,9.8,16.01H9.8Z"/><path fill="#F6CD01" d="M22.98,30.14l-3.39,5.88c-.84,1.46-2.7,1.96-4.16,1.11-1.46-.84-1.96-2.7-1.12-4.16l3.41-5.9c1.09-1.83,2.64-3.42,4.62-4.56,2.06-1.19,4.31-1.74,6.54-1.71h0s6.53,0,6.53,0c1.68,0,3.05,1.36,3.05,3.04,0,1.68-1.37,3.04-3.05,3.04h-6.66s0,0,0,0C26.31,26.88,24.16,28.19,22.98,30.14H22.98Z"/><path fill="#F6CD01" d="M28.81,37.5c2.09,0,3.78-1.69,3.78-3.77,0-2.09-1.69-3.78-3.78-3.78-2.08,0-3.77,1.69-3.77,3.78C25.04,35.81,26.73,37.5,28.81,37.5H28.81Z"/><path fill="#FA466B" d="M.51,17.38c-1.05,1.81-.43,4.12,1.38,5.16,1.8,1.04,4.11.42,5.16-1.38,1.04-1.81.42-4.12-1.39-5.16C3.86,14.96,1.55,15.58.51,17.38H.51Z"/><path fill="#06CBAD" d="M32.08,2.93c-1.04-1.81-3.35-2.43-5.16-1.38-1.8,1.04-2.42,3.35-1.38,5.15,1.04,1.81,3.35,2.43,5.16,1.38C32.5,7.04,33.12,4.73,32.08,2.93H32.08Z"/></svg>
+        <div><b id="stTitle">Statutul Sindicatului C.O.R.E.</b><small>10 capitole · 37 de articole · 15 pagini</small></div>
+      </div>
+      <div class="st-tools">
+        <span class="st-pg" id="stPg" aria-live="polite">Pagina 1 / 15</span>
+        <button type="button" class="st-ib st-zoom" id="stZo" aria-label="Micșorează"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+        <button type="button" class="st-ib st-zoom" id="stZi" aria-label="Mărește"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+        <a class="st-dl" href="Statut_Sindicat_CORE.pdf" download="Statut_Sindicat_CORE.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Descarcă PDF</span></a>
+        <button type="button" class="st-ib" data-st-close aria-label="Închide statutul"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <label class="st-mtoc"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Mergi la capitolul</span><select id="stSel"></select></label>
+    </div>
+    <div class="st-body">
+      <nav class="st-toc" aria-label="Cuprinsul statutului"><h3>Cuprins</h3><ol id="stToc"></ol></nav>
+      <div class="st-view" id="stView" tabindex="0" aria-label="Paginile statutului"><div class="st-pages" id="stPages"></div></div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  const PDF='Statut_Sindicat_CORE.pdf', N=15;
+  const CH=[
+    [1,'Principii de organizare și funcționare','Art. 1–4',1],
+    [2,'Scopul și obiectivele','Art. 5–8',2],
+    [3,'Denumirea și sediul','Art. 9',3],
+    [4,'Calitatea de membru: dobândire, suspendare, încetare','Art. 10–14',3],
+    [5,'Drepturile și îndatoririle membrilor','Art. 15–16',6],
+    [6,'Cotizația','Art. 17–18',7],
+    [7,'Organele de conducere','Art. 19–24',7],
+    [8,'Patrimoniul','Art. 25–32',12],
+    [9,'Reorganizare, dizolvare, lichidare','Art. 33',14],
+    [10,'Dispoziții finale și tranzitorii','Art. 34–37',14]
+  ];
+  const COL=['#F4476B','#0ACDB0','#F5C800','#FFFFFF'];
+  const d=document.documentElement, st=document.getElementById('st'), view=document.getElementById('stView'), pagesEl=document.getElementById('stPages'),
+        toc=document.getElementById('stToc'), sel=document.getElementById('stSel'), pg=document.getElementById('stPg');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let pdf=null, loading=null, zoom=1, cur=1, pinned=null, lastFocus=null, built=false, jumping=0; const rendered=new Map();
+
+  CH.forEach((c,i)=>{
+    const li=document.createElement('li'); const b=document.createElement('button'); b.type='button'; b.className='st-ch'; b.style.setProperty('--c',COL[i%4]); b.dataset.i=i;
+    b.innerHTML=`<span class="n">${c[0]}</span><span><b></b><small>${c[2]} · pag. ${c[3]}</small></span>`; b.querySelector('b').textContent=c[1];
+    b.addEventListener('click',()=>goChapter(i)); li.appendChild(b); toc.appendChild(li);
+    const o=document.createElement('option'); o.value=i; o.textContent=`Cap. ${c[0]} · ${c[1]} (pag. ${c[3]})`; sel.appendChild(o);
+  });
+  sel.addEventListener('change',()=>goChapter(+sel.value));
+
+  function lib(){
+    if(window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+    return new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js'; s.onload=()=>res(window.pdfjsLib); s.onerror=rej; document.head.appendChild(s); });
+  }
+  function build(){
+    if(built) return; built=true;
+    for(let i=1;i<=N;i++){ const p=document.createElement('div'); p.className='st-page ld'; p.id='stp'+i; p.dataset.n=i; p.setAttribute('role','img'); p.setAttribute('aria-label','Pagina '+i);
+      const n=document.createElement('span'); n.className='num'; n.textContent=i+' / '+N; p.appendChild(n); pagesEl.appendChild(p); }
+    const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) render(+e.target.dataset.n); }),{root:view,rootMargin:'600px 0px'});
+    pagesEl.querySelectorAll('.st-page').forEach(p=>io.observe(p));
+  }
+  async function load(){
+    if(pdf) return pdf; if(loading) return loading;
+    loading=(async()=>{ const L=await lib(); L.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      pdf=await L.getDocument({url:PDF,isEvalSupported:false}).promise; return pdf; })();
+    return loading;
+  }
+  async function render(n){
+    const el=document.getElementById('stp'+n); if(!el) return;
+    const w=Math.round(el.clientWidth*(window.devicePixelRatio||1)); if(rendered.get(n)===w) return; rendered.set(n,w);
+    try{
+      const doc=await load(); const page=await doc.getPage(n); const vp0=page.getViewport({scale:1}); const vp=page.getViewport({scale:w/vp0.width});
+      const c=document.createElement('canvas'); c.width=Math.round(vp.width); c.height=Math.round(vp.height);
+      await page.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;
+      const old=el.querySelector('canvas'); if(old) old.replaceWith(c); else el.insertBefore(c,el.firstChild); el.classList.remove('ld');
+    }catch(err){ rendered.delete(n); fail(); }
+  }
+  let failed=false;
+  function fail(){ if(failed) return; failed=true; pagesEl.innerHTML=`<p class="st-msg">Previzualizarea nu a putut fi încărcată în acest browser. <a href="${PDF}" download="Statut_Sindicat_CORE.pdf">Descarcă statutul (PDF)</a> sau <a href="${PDF}" target="_blank" rel="noopener">deschide-l într-o filă nouă</a>.</p>`; }
+
+  function setCur(n){ cur=n; pg.textContent='Pagina '+n+' / '+N;
+    let a=0; CH.forEach((c,i)=>{ if(c[3]<=n) a=i; }); if(pinned!==null && CH[pinned][3]===n) a=pinned;
+    toc.querySelectorAll('.st-ch').forEach((b,i)=>b.setAttribute('aria-current',i===a?'true':'false')); sel.value=a; }
+  view.addEventListener('scroll',()=>{ const top=view.getBoundingClientRect().top+view.clientHeight*0.3; let n=1;
+    pagesEl.querySelectorAll('.st-page').forEach(p=>{ if(p.getBoundingClientRect().top<=top) n=+p.dataset.n; }); if(n!==cur){ if(Date.now()<jumping) return; if(pinned!==null && CH[pinned][3]!==n) pinned=null; setCur(n); } },{passive:true});
+  function goChapter(i){ pinned=i; jumping=Date.now()+1100; const el=document.getElementById('stp'+CH[i][3]); if(el) view.scrollTo({top:el.offsetTop-18,behavior:reduce?'auto':'smooth'}); setCur(CH[i][3]); }
+  function setZoom(z){ zoom=Math.max(.7,Math.min(1.8,z)); const keep=cur; st.style.setProperty('--z',zoom); rendered.clear();
+    requestAnimationFrame(()=>{ const el=document.getElementById('stp'+keep); if(el) view.scrollTop=el.offsetTop-18; pagesEl.querySelectorAll('.st-page').forEach(p=>{ const r=p.getBoundingClientRect(); if(r.bottom>-600&&r.top<innerHeight+600) render(+p.dataset.n); }); }); }
+  document.getElementById('stZi').addEventListener('click',()=>setZoom(zoom+.15));
+  document.getElementById('stZo').addEventListener('click',()=>setZoom(zoom-.15));
+
+  function open(atChapter){
+    lastFocus=document.activeElement; st.hidden=false; st.classList.add('open'); d.classList.add('st-lock'); build();
+    requestAnimationFrame(()=>requestAnimationFrame(()=>st.classList.add('in')));
+    load().catch(fail); setCur(1);
+    if(location.hash!=='#statut') try{ history.replaceState(null,'','#statut'); }catch(e){}
+    setTimeout(()=>{ if(typeof atChapter==='number') goChapter(atChapter); st.querySelector('.st-dl').focus({preventScroll:true}); },380);
+  }
+  function close(){
+    st.classList.remove('in'); d.classList.remove('st-lock');
+    if(location.hash==='#statut') try{ history.replaceState(null,'',location.pathname+location.search); }catch(e){}
+    setTimeout(()=>{ st.classList.remove('open'); st.hidden=true; if(lastFocus&&lastFocus.focus) lastFocus.focus({preventScroll:true}); },400);
+  }
+  st.querySelectorAll('[data-st-close]').forEach(b=>b.addEventListener('click',close));
+  document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-st-open]'); if(!b) return; e.preventDefault(); e.stopPropagation(); const c=b.dataset.stChapter; open(c?(+c-1):undefined); });
+  document.addEventListener('keydown',e=>{ if(!st.classList.contains('open')) return;
+    if(e.key==='Escape'){ e.preventDefault(); close(); }
+    else if((e.key==='+'||e.key==='=')&&!e.ctrlKey&&!e.metaKey){ setZoom(zoom+.15); } else if(e.key==='-'&&!e.ctrlKey&&!e.metaKey){ setZoom(zoom-.15); }
+    else if(e.key==='Tab'){ const f=[...st.querySelectorAll('button,a,select,[tabindex="0"]')].filter(x=>x.offsetParent!==null); const a=f[0], z=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();} else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();} } });
+  window.CoreStatut={open,close};
+  // a link ending in #statut opens the reader straight away (after the intro)
+  function whenReady(cb){ if(!d.classList.contains('is-loading')) return cb(); const mo=new MutationObserver(()=>{ if(!d.classList.contains('is-loading')){ mo.disconnect(); cb(); } }); mo.observe(d,{attributes:true,attributeFilter:['class']}); }
+  if(location.hash==='#statut') whenReady(()=>setTimeout(()=>open(),200));
+})();
+</script>
+
 </body></html>
